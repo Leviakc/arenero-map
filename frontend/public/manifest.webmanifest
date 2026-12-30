@@ -1,0 +1,11 @@
+{
+  "name": "AreneroMap",
+  "short_name": "AreneroMap",
+  "description": "Mapa personal y offline-first de baños calificados.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "es-MX",
+  "icons": []
+}
