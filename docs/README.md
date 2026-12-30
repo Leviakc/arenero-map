@@ -1,10 +1,9 @@
 # Documentación — AreneroMap
 
-Espacio para diagramas de arquitectura, decisiones técnicas, esquemas de base de datos, bocetos de UI y notas de diseño.
+Índice de decisiones técnicas y diseño del proyecto:
 
-```
-cd /home/gomen/Documents/go/anereno-map
-make db-up       # levanta Postgres con podman compose
-make dev-back    # API en http://localhost:8080/health
-make dev-front   # SolidJS en http://localhost:3000
-```
+- [`architecture.md`](./architecture.md) — Visión general, stack tecnológico y estrategia offline-first.
+- [`schema.dbml`](./schema.dbml) — Diagrama de base de datos en DBML (compatible con `dbdiagram.io`).
+- [`database.md`](./database.md) — Constraints SQL, índices parciales, políticas `ON DELETE` y reglas de negocio.
+- [`api-contract.md`](./api-contract.md) — Endpoints `/api`, estrategia de sesiones (`HttpOnly` + `sessions`), sync incremental y Adapter de Reverse Geocoding.
+- [`roadmap.md`](./roadmap.md) — Fases 1–3, historias de usuario, estimaciones y estrategia de deploy en Hetzner + CI/CD.
