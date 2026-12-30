@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <path id="forma-mapa" d="M 46 104
+                             L 108 70
+                             L 196 106
+                             L 318 48
+                             L 408 80
+                             L 456 62
+                             L 456 352
+                             L 340 316
+                             L 236 368
+                             L 110 324
+                             L 46 352 Z" />
+    <clipPath id="clip-mapa">
+      <use href="#forma-mapa" />
+    </clipPath>
+  </defs>
+
+
+  <use href="#forma-mapa" x="6" y="10" fill="#8C735B" opacity="0.45" />
+
+
+  <g id="mapa">
+
+    <use href="#forma-mapa" fill="#FCEBC9" />
+
+
+    <g clip-path="url(#clip-mapa)">
+      <polygon points="108,60 236,60 236,380 108,380" fill="#F2D9A8" opacity="0.55" />
+      <polygon points="408,50 460,50 460,360 408,360" fill="#F2D9A8" opacity="0.4" />
+
+
+      <line x1="108" y1="74" x2="108" y2="294" stroke="#8C775E" stroke-width="14" stroke-linecap="round" opacity="0.85" />
+      <line x1="236" y1="92" x2="236" y2="338" stroke="#8C775E" stroke-width="14" stroke-linecap="round" opacity="0.65" />
+
+
+      <path d="M 50 234
+               C 74 214, 92 206, 114 206
+               C 152 206, 184 286, 236 286
+               C 284 286, 306 232, 342 224
+               C 374 218, 392 238, 424 234" fill="none" stroke="#111111" stroke-width="14" stroke-linecap="round" stroke-dasharray="16 28" />
+    </g>
+
+
+    <use href="#forma-mapa" fill="none" stroke="#111111" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+
+
+    <g id="pin-ubicacion">
+      <path d="M 342 224
+               L 303.6 172.8
+               A 48 48 0 1 1 380.4 172.8
+               Z" fill="#E64322" stroke="#111111" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="342" cy="144" r="16" fill="#111111" />
+    </g>
+  </g>
+</svg>

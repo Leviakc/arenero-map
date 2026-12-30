@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="62" y="168" width="404" height="196" rx="98" ry="98" fill="#8C735B" opacity="0.45" />
+  <rect x="54" y="158" width="404" height="196" rx="98" ry="98" fill="#93D487" stroke="#111111" stroke-width="22" />
+  <text x="256" y="258" text-anchor="middle" dominant-baseline="central" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="96" font-weight="600" fill="#111111" letter-spacing="-1">Gratis</text>
+</svg>

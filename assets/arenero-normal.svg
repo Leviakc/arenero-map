@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="arenero">
+
+    <path d="M 142 178
+             L 370 178
+             Q 392 178 406 196
+             L 452 262
+             Q 462 276 452 292
+             L 60 292
+             Q 50 276 60 262
+             L 106 196
+             Q 120 178 142 178 Z" fill="#E06A46" />
+
+
+    <path d="M 144 192
+             L 368 192
+             L 424 270
+             L 88 270 Z" fill="#C95636" />
+
+
+    <path d="M 110 198 L 66 264 Q 62 272 72 274 L 96 274 L 136 202 Z" fill="#F29B79" opacity="0.55" />
+    <path d="M 402 198 L 446 264 Q 450 272 440 274 L 416 274 L 376 202 Z" fill="#F29B79" opacity="0.4" />
+
+
+    <path d="M 96 272
+             Q 125 232 152 222
+             Q 182 210 212 218
+             Q 234 224 256 218
+             Q 280 212 302 218
+             Q 332 204 362 220
+             Q 390 234 416 272 Z" fill="#F7D8A8" stroke="#111111" stroke-width="11" stroke-linejoin="round" />
+
+
+    <path d="M 340 220 Q 375 232 406 268 L 368 268 Q 354 240 340 220 Z" fill="#E6BE84" opacity="0.7" />
+
+
+    <g fill="#C49E6C">
+      <ellipse cx="164" cy="248" rx="9" ry="5" transform="rotate(-12 164 248)" />
+      <ellipse cx="188" cy="238" rx="7" ry="4" transform="rotate(10 188 238)" />
+      <ellipse cx="216" cy="248" rx="8" ry="4" transform="rotate(-6 216 248)" />
+      <ellipse cx="268" cy="246" rx="9" ry="4.5" transform="rotate(8 268 246)" />
+      <ellipse cx="326" cy="238" rx="10" ry="4.5" transform="rotate(14 326 238)" />
+      <circle cx="144" cy="256" r="4" />
+      <circle cx="358" cy="254" r="4.5" />
+    </g>
+
+
+    <path d="M 60 282
+             Q 256 292 452 282
+             L 418 378
+             Q 412 394 392 394
+             L 120 394
+             Q 100 394 94 378 Z" fill="#E06A46" />
+
+
+    <path d="M 122 285
+             Q 256 293 386 285
+             L 368 394
+             L 140 394 Z" fill="#FBF0D9" />
+
+
+    <path d="M 66 286 Q 130 294 256 294 Q 382 294 446 286 L 442 296 Q 256 304 70 296 Z" fill="#FFF0E0" opacity="0.5" />
+
+
+    <path d="M 142 178
+             L 370 178
+             Q 392 178 406 196
+             L 452 262
+             Q 462 276 452 292
+             L 418 378
+             Q 412 394 392 394
+             L 120 394
+             Q 100 394 94 378
+             L 60 292
+             Q 50 276 60 262
+             L 106 196
+             Q 120 178 142 178 Z" fill="none" stroke="#111111" stroke-width="14" stroke-linejoin="round" />
+
+
+    <path d="M 84 268 Q 256 282 428 268" fill="none" stroke="#111111" stroke-width="13" stroke-linecap="round" />
+
+
+    <g id="huella" fill="#111111">
+
+      <path d="M 256 330
+               C 238 330 222 350 226 364
+               C 230 375 244 373 256 370
+               C 268 373 282 375 286 364
+               C 290 350 274 330 256 330 Z" />
+
+      <ellipse cx="212" cy="332" rx="10.5" ry="14.5" transform="rotate(-24 212 332)" />
+      <ellipse cx="239" cy="312" rx="10.5" ry="15.5" transform="rotate(-8 239 312)" />
+      <ellipse cx="273" cy="312" rx="10.5" ry="15.5" transform="rotate(8 273 312)" />
+      <ellipse cx="300" cy="332" rx="10.5" ry="14.5" transform="rotate(24 300 332)" />
+    </g>
+  </g>
+
+
+  <g id="lineas-superiores" stroke="#111111" stroke-width="16" stroke-linecap="round">
+    <line x1="194" y1="68" x2="214" y2="114" />
+    <line x1="250" y1="44" x2="253" y2="108" />
+    <line x1="308" y1="60" x2="294" y2="110" />
+  </g>
+</svg>

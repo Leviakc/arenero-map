@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="62" y="168" width="404" height="196" rx="98" ry="98" fill="#8C735B" opacity="0.45" />
+ <rect x="54" y="158" width="404" height="196" rx="98" ry="98" fill="#C49CD8" stroke="#111111" stroke-width="22" />
+ <g id="corona">
+     <path d="M 128 304
+             L 116 242
+             L 142 260
+             L 166 224
+             L 190 260
+             L 216 242
+             L 204 304 Z" fill="#FFC425" stroke="#111111" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="116" cy="232" r="9" fill="#FFC425" stroke="#111111" stroke-width="10" />
+    <circle cx="166" cy="214" r="9.5" fill="#FFC425" stroke="#111111" stroke-width="10" />
+    <circle cx="216" cy="232" r="9" fill="#FFC425" stroke="#111111" stroke-width="10" />
+  </g>
+  <text x="332" y="258" text-anchor="middle" dominant-baseline="central" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="94" font-weight="600" fill="#111111">VIP</text>
+</svg>

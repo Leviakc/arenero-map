@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+   <rect x="36" y="76" width="440" height="276" rx="92" ry="92" fill="#E64322" stroke="#111111" stroke-width="16" />
+  <g id="velocidad" stroke="#111111" stroke-width="12" stroke-linecap="round">
+    <line x1="88" y1="178" x2="116" y2="178" />
+    <line x1="78" y1="216" x2="122" y2="216" />
+    <line x1="92" y1="254" x2="124" y2="254" />
+  </g>
+ <g id="gato">
+     <path d="M 364 234
+             Q 398 236 420 250
+             Q 430 260 418 272
+             Q 404 278 372 264 Z" fill="#FFFDF7" stroke="#111111" stroke-width="14" stroke-linejoin="round" />
+
+
+    <path d="M 208 194
+             C 188 170 160 156 142 174
+             C 130 186 142 206 158 198
+             C 170 192 182 206 196 220
+             C 186 236 180 250 162 260
+             C 144 272 132 292 146 306
+             C 160 318 178 302 190 286
+             C 208 288 228 276 244 266
+             C 272 278 304 276 328 266
+             C 350 280 374 290 396 296
+             C 414 300 424 282 412 268
+             C 396 250 374 244 354 230
+             C 354 222 356 218 362 218
+             C 386 222 408 214 418 196
+             Q 430 190 430 176
+             Q 430 164 418 162
+             C 416 148 406 138 392 132
+             L 390 112
+             Q 386 100 376 110
+             L 366 128
+             Q 352 126 338 132
+             L 322 110
+             Q 310 98 304 114
+             L 298 150
+             L 286 160
+             L 296 170
+             Q 294 176 296 180
+             C 264 176 232 178 208 194 Z" fill="#FFFDF7" stroke="#111111" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+ <path d="M 309 141 L 314 120 L 326 134 Z" fill="#F2B8A2" stroke="#F2B8A2" stroke-width="3" stroke-linejoin="round" />
+    <path d="M 366 171 Q 379 155 391 171" fill="none" stroke="#111111" stroke-width="9.5" stroke-linecap="round" />
+    <path d="M 398 187 Q 410 198 422 189" fill="none" stroke="#111111" stroke-width="9" stroke-linecap="round" />
+  </g>
+</svg>

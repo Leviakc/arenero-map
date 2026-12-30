@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="pin-mapa">
+    <path d="M 256 382
+             L 162 215
+             A 108 108 0 1 1 350 215
+             Z" fill="#E64322" stroke="#111111" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+    <g id="huella" fill="#111111">
+      <path d="M 256 174
+               C 234 174 218 198 222 215
+               C 226 229 242 227 256 223
+               C 270 227 286 229 290 215
+               C 294 198 278 174 256 174 Z" />
+
+
+      <ellipse cx="206" cy="164" rx="11.5" ry="16" transform="rotate(-24 206 164)" />
+      <ellipse cx="236" cy="138" rx="11.5" ry="17.5" transform="rotate(-8 236 138)" />
+      <ellipse cx="276" cy="138" rx="11.5" ry="17.5" transform="rotate(8 276 138)" />
+      <ellipse cx="306" cy="164" rx="11.5" ry="16" transform="rotate(24 306 164)" />
+    </g>
+  </g>
+</svg>

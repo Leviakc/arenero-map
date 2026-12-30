@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="clip-cilindro">
+      <path d="M 66 124 L 66 332 A 136 44 0 0 0 338 332 L 338 124 Z" />
+    </clipPath>
+  </defs>
+  <g id="rollo-papel" transform="rotate(-3.5 215 240)">
+    <path d="M 330 142
+             Q 384 134 422 142
+             C 432 145 436 164 432 184
+             C 428 202 424 212 430 228
+             C 436 244 436 260 430 278
+             C 425 294 436 312 434 328
+             Q 432 336 420 336
+             Q 378 330 330 336 Z" fill="#FDF3E1" stroke="#111111" stroke-width="15" stroke-linejoin="round" />
+    <path d="M 66 124
+             L 66 332
+             A 136 44 0 0 0 338 332
+             L 338 124 Z" fill="#FDF3E1" />
+    <rect x="298" y="124" width="44" height="260" fill="#F0DEC0" opacity="0.65" clip-path="url(#clip-cilindro)" />
+    <path d="M 66 124
+             L 66 332
+             A 136 44 0 0 0 338 332
+             L 338 124 Z" fill="none" stroke="#111111" stroke-width="15" stroke-linejoin="round" />
+
+
+    <ellipse cx="202" cy="124" rx="136" ry="48" fill="#FDF3E1" stroke="#111111" stroke-width="15" />
+
+
+    <ellipse cx="202" cy="122" rx="54" ry="16" fill="#3B2B1E" stroke="#111111" stroke-width="14" />
+
+
+    <g id="huella" fill="#111111">
+
+      <path d="M 202 264
+               C 182 264 166 285 170 300
+               C 174 312 188 310 202 306
+               C 216 310 230 312 234 300
+               C 238 285 222 264 202 264 Z" />
+
+      <ellipse cx="156" cy="264" rx="11" ry="15" transform="rotate(-24 156 264)" />
+      <ellipse cx="184" cy="242" rx="11" ry="16" transform="rotate(-8 184 242)" />
+      <ellipse cx="220" cy="242" rx="11" ry="16" transform="rotate(8 220 242)" />
+      <ellipse cx="248" cy="264" rx="11" ry="15" transform="rotate(24 248 264)" />
+    </g>
+  </g>
+</svg>
