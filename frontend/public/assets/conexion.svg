@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="ondas-wifi" fill="none" stroke="#0E3B18" stroke-width="30" stroke-linecap="round">
+    <path d="M 42 202 A 245 245 0 0 1 418 202" />
+    <path d="M 100 243 A 175 175 0 0 1 360 243" />
+    <path d="M 155 287 A 105 105 0 0 1 305 287" />
+  </g>
+  <circle cx="230" cy="360" r="32" fill="#24823B" stroke="#0E3B18" stroke-width="22" />
+  <g id="check-badge">
+    <circle cx="396" cy="374" r="66" fill="#127A33" stroke="#0E3B18" stroke-width="20" />
+    <path d="M 368 376 L 388 396 L 426 352" fill="none" stroke="#F5F3D7" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="62" y="168" width="404" height="196" rx="98" ry="98" fill="#8C735B" opacity="0.45" />
+  <rect x="54" y="158" width="404" height="196" rx="98" ry="98" fill="#FCE6BF" stroke="#111111" stroke-width="22" />
+ <g id="taza-cafe">
+     <ellipse cx="158" cy="296" rx="44" ry="12" fill="#FDF3E1" stroke="#111111" stroke-width="11" />
+ <path d="M 194 238 C 222 236, 222 272, 190 272" fill="none" stroke="#111111" stroke-width="11" stroke-linecap="round" />
+ <path d="M 120 222
+             L 120 246
+             C 120 278, 138 292, 158 292
+             C 178 292, 196 278, 196 246
+             L 196 222 Z" fill="#FDF3E1" stroke="#111111" stroke-width="11" stroke-linejoin="round" />
+ <ellipse cx="158" cy="222" rx="38" ry="14" fill="#9E7352" stroke="#111111" stroke-width="11" />
+ <ellipse cx="158" cy="220" rx="22" ry="5" fill="#BA8E6A" opacity="0.65" />
+  </g>
+ <text x="252" y="258" text-anchor="start" dominant-baseline="central" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="80" font-weight="600" fill="#111111">Café</text>
+</svg>
